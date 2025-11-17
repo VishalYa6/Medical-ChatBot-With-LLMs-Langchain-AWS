@@ -119,12 +119,4 @@ docker run -p 8080:8080 --env-file .env medical-chatbot
 - Add unit tests and CI checks.
 
 
-## Credits
-Original author info in `setup.py` (Boktiar Ahmed Bappy). This README was generated from the repository layout and code.
-
-
----
-If you'd like, I can also:
-- Add examples `.env.example` and a small `README` section for Pinecone account setup.
-- Create a short script to verify environment and run a quick smoke test.
 
